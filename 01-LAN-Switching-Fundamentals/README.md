@@ -1,4 +1,41 @@
+# Project 1: Basic Switch Configuration, ARP Resolution, SVI & MAC Learning
 
+## 1. Topology Design & Objectives
+This lab simulates a foundational Layer 2 LAN environment in Cisco Packet Tracer consisting of two interconnected switches (`BUC-SW1` and a secondary switch) and two end-host workstations (`PC-A` and `PC-B`). 
+
+**Core Objectives:**
+* Configure basic device identification, console access security, and encrypted privileged EXEC protection on Cisco IOS switches.
+* Establish remote Layer 2 management connectivity by configuring a Switch Virtual Interface (`VLAN 1` SVI) alongside static IPv4 addressing on end hosts.
+* Analyze real-world Layer 2/Layer 3 behavior during ICMP connectivity testing—specifically observing ARP broadcast resolution, CPU-handled SVI latency, BIA vs. active MAC addressing, and dynamic CAM table population.
+
+---
+
+## 2. Cisco IOS CLI Reference
+
+### Basic Hardening & Management Configuration (`BUC-SW1`)
+```ios
+! Set device hostname and disable accidental DNS lookups on CLI typos
+hostname BUC-SW1
+no ip domain-lookup
+
+! Secure Privileged EXEC Mode with an irreversible cryptographic hash (MD5/SHA)
+enable secret <password>
+
+! Secure the physical console port (both password and login are required)
+line console 0
+ password <console_password>
+ login
+exit
+
+! Encrypt all remaining plaintext passwords in the running-config (Type 7)
+service password-encryption
+
+! Configure the Switch Virtual Interface (SVI) for remote management
+interface vlan 1
+ ip address 192.168.1.11 255.255.255.0
+ no shutdown
+exit
+```
 **CCNA Lab Notes: Basic Configuration, ARP, SVI, and MAC Address Table**
 
 During the switch configuration, after assigning a hostname, I used the command **no ip domain-lookup**. When switches receive a mistyped command, they automatically assume it was an attempt to access a computer or a network domain via DNS. This means they enter a "Translating..." state and wait several tens of seconds for a timeout from a non-existent DNS server. By using the no ip domain-lookup command, we instruct the switch not to search for DNS servers, but rather to assume it is a typo.
