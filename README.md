@@ -34,6 +34,3 @@ Each section in this repository is documented like an engineering write-up and i
 
   *Continuously updated as I advance through CCNA and prepare for specialized studies in Complex Computer Network Security.*
 
----
-
-*Continuously updated as I advance through CCNA and prepare for specialized studies in Complex Computer Network Security.*
