@@ -1,7 +1,7 @@
 # Project 1: Basic Switch Configuration, ARP Resolution, SVI & MAC Learning
 
 ## 1. Topology Design & Objectives
-This lab simulates a foundational Layer 2 LAN environment in Cisco Packet Tracer consisting of two interconnected switches (`BUC-SW1` and a secondary switch) and two end-host workstations (`PC-A` and `PC-B`). 
+This lab simulates a foundational Layer 2 LAN environment in Cisco Packet Tracer consisting of two interconnected switches (`BUC-SW1` and `BUC-SW2`) and two end-host workstations (`PC-A` and `PC-B`). 
 
 **Core Objectives:**
 * Configure basic device identification, console access security, and encrypted privileged EXEC protection on Cisco IOS switches.
