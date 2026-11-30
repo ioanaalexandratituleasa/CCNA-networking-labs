@@ -10,8 +10,8 @@ Rather than storing isolated exercises, this repository is organized around **pr
 
 | Milestone / Folder | CCNA Modules Covered | Focus & Mini-Project Scope | Status |
 | :--- | :--- | :--- | :--- |
-| **`01-LAN-Switching-Fundamentals`** | Modules 1 – 6 | Physical cabling, console access (Serial & Mini-USB), Cisco IOS CLI navigation, basic switch hardening, Ethernet framing, and MAC address table analysis. |  *In Progress* |
-| **`02-Network-Layer-and-Routing`** | Modules 7 – 12 | IPv4/IPv6 addressing, subnetting (FLSM/VLSM), ARP mechanics, router configuration, default gateways, and inter-network routing. |  *Upcoming* |
+| **`01-LAN-Switching-Fundamentals`** | Modules 1 – 7 | Physical cabling, console access (Serial & Mini-USB), Cisco IOS CLI navigation, basic switch hardening, Ethernet framing, and MAC address table analysis. |  *Done* |
+| **`02-Network-Layer-and-Routing`** | Modules 8 – 12 | IPv4/IPv6 addressing, subnetting (FLSM/VLSM), ARP mechanics, router configuration, default gateways, and inter-network routing. |  *In progress* |
 | **`03-Services-and-Network-Security`** | Modules 13 – 17 | Transport layer protocols (TCP/UDP), DHCP & DNS services, basic Access Control Lists (ACLs), and switch port security. |  *Planned* |
 
 ---
